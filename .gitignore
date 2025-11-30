@@ -1,0 +1,16 @@
+# Carpetas que jamás deben ir al repo
+node_modules/
+npm-debug.log
+dist/
+build/
+
+# Variables privadas
+.env
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+logs.txt
+*.log
